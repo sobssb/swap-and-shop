@@ -151,6 +151,12 @@ const Product = () => {
               <p className="w-50 text-[1rem] font-semibold">Material</p>
               <p>Polycarbonate</p>
             </div>
+            <div className="flex items-center gap-9 mb-2">
+              <p className="w-50 text-[1rem] font-semibold">
+                Item dimensions L x W x H
+              </p>
+              <p>8.27 x 4.74 x 0.63 inches</p>
+            </div>
           </div>
         </section>
 
@@ -308,6 +314,26 @@ const Product = () => {
                     <p className="w-50 text-[1rem] font-semibold">Material</p>
                     <p>Polycarbonate</p>
                   </div>
+
+                  <div className="flex items-center gap-9 mb-2">
+                    <p className="w-50 text-[1rem] font-semibold">
+                      Item dimensions L x W x H
+                    </p>
+                    <p>8.27 x 4.74 x 0.63 inches</p>
+                  </div>
+
+                  <ul className="">
+                    <li>
+                      Super Magnetic Attraction: Powerful built-in magnets,
+                      easier place-and-go wireless charging and compatible
+                    </li>
+                    <li>
+                      Compatability: Only compatible with iPhone 17 Pro Max;
+                      precise cutouts for easy access to all parts, buttons,
+                      sensors and cameras, soft and sensitive buttons with good
+                      reposse, are easy to press
+                    </li>
+                  </ul>
                 </div>
               )}
             </div>

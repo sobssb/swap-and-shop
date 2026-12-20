@@ -1,4 +1,3 @@
-import React from "react";
 import { useStoreState, useStoreActions } from "easy-peasy";
 import { useNavigate } from "react-router-dom";
 // icons
@@ -16,6 +15,7 @@ const SearchDropDown = () => {
   // close drop down option on clicked link
 
   const handleCloseOptions = (query) => {
+    if (!query) return;
     navigate(`/searchedProduct?q=${encodeURIComponent(query)}`);
     setIsSearch(false);
   };
@@ -28,13 +28,14 @@ const SearchDropDown = () => {
             <li
               className="flex items-center gap-4 justify-start py-2 cursor-pointer -mx-4 px-4 hover:bg-[#F7F7F7] 
                             active:bg-gray-300"
+              onMouseDown={(e) => e.preventDefault()}
               onClick={() => handleCloseOptions(searchResult)}
             >
               <IoSearchSharp className="text-2xl" />
 
               {searchResult?.length < 100
                 ? `${searchResult}`
-                : `${searchResult?.slice(0, 500)}...`}
+                : `${searchResult?.slice(0, 100)}...`}
             </li>
 
             {filteredResult?.length > 0 &&
@@ -43,6 +44,7 @@ const SearchDropDown = () => {
                   className="flex items-center gap-2.5 justify-between py-2 -mx-4 px-4 border-t border-slate-300 cursor-pointer hover:bg-[#F7F7F7] 
                             active:bg-gray-300"
                   key={index}
+                  onMouseDown={(e) => e.preventDefault()}
                   onClick={() => handleCloseOptions(product)}
                 >
                   <div className="flex gap-4 items-center justify-between">

@@ -1,5 +1,4 @@
 import { useStoreActions, useStoreState } from "easy-peasy";
-import useDetectOutsideClick from "../../hooks/useDetectOutsideClick";
 import SearchDropDown from "./SearchDropDown";
 import ArrowDropDown from "../ArrowDropDown";
 import NavBarLinkListNames from "../../data/NavBarLinkListNames";
@@ -15,15 +14,11 @@ const SearchForm = () => {
 
   const { allCategories } = NavBarLinkListNames();
 
-  const closeSearch = useDetectOutsideClick(() => setIsSearch(false));
-
   const { handleSearchSubmit } = useHandleSearchSubmit();
-  // flex grow relative z-100
-
+  
   return (
     <div
       className="px-3 lg:px-0 my-1 lg:my-0 flex grow relative border-y-[.5px] lg:border-y-0 border-slate-200 lg:border-0 py-2 lg:py-0 w-full z-50"
-      // ref={closeSearch}
     >
       <form action="" className=" flex grow" onSubmit={handleSearchSubmit}>
         <input
@@ -34,6 +29,7 @@ const SearchForm = () => {
           placeholder="Search Anything"
           onClick={() => setIsSearch(true)}
           onFocus={() => setIsSearch(true)}
+          onBlur={() => setIsSearch(false)}
         />
 
         <button

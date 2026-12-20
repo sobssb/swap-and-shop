@@ -70,7 +70,7 @@ const NavBarLinkListNames = () => {
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
         {
-          text: "Sell on ebay",
+          text: "Sell on Swap & Shop",
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
       ],
@@ -106,7 +106,7 @@ const NavBarLinkListNames = () => {
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
         {
-          text: "Sell on ebay",
+          text: "Sell on Swap & Shop",
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
       ],
@@ -142,7 +142,7 @@ const NavBarLinkListNames = () => {
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
         {
-          text: "Sell on ebay",
+          text: "Sell on Swap & Shop",
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
       ],
@@ -178,7 +178,7 @@ const NavBarLinkListNames = () => {
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
         {
-          text: "Sell on ebay",
+          text: "Sell on Swap & Shop",
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
       ],
@@ -214,7 +214,7 @@ const NavBarLinkListNames = () => {
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
         {
-          text: "Sell on ebay",
+          text: "Sell on Swap & Shop",
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
       ],
@@ -250,7 +250,7 @@ const NavBarLinkListNames = () => {
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
         {
-          text: "Sell on ebay",
+          text: "Sell on Swap & Shop",
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
       ],
@@ -286,7 +286,7 @@ const NavBarLinkListNames = () => {
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
         {
-          text: "Sell on ebay",
+          text: "Sell on Swap & Shop",
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
       ],
@@ -322,7 +322,7 @@ const NavBarLinkListNames = () => {
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
         {
-          text: "Sell on ebay",
+          text: "Sell on Swap & Shop",
           url: `/searchedProduct?q=${encodeURIComponent("/")}`,
         },
       ],
